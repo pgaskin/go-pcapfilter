@@ -228,6 +228,7 @@ const (
 	DLT_EDK2_MM                    = LinkType(bpf_wasm.DLT_EDK2_MM)
 	DLT_DEBUG_ONLY                 = LinkType(bpf_wasm.DLT_DEBUG_ONLY)
 	DLT_DECT_NR_TAP                = LinkType(bpf_wasm.DLT_DECT_NR_TAP)
+	DLT_ETW2                       = LinkType(bpf_wasm.DLT_ETW2)
 )
 
 // LookupLinkType gets a link-layer type by name (e.g. "EN10MB" or "DLT_EN10MB") case-insensitively.
@@ -671,6 +672,8 @@ func LookupLinkType(name string) (LinkType, bool) {
 		return DLT_DEBUG_ONLY, true
 	case "DECT_NR_TAP":
 		return DLT_DECT_NR_TAP, true
+	case "ETW2":
+		return DLT_ETW2, true
 	default:
 		return 0, false
 	}

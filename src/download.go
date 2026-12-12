@@ -16,7 +16,7 @@ import (
 
 const (
 	Repo   = "the-tcpdump-group/libpcap"
-	Commit = "69733af23aa55f221aaa5e23053f13eb55af4d35"
+	Commit = "8ab4e6ebb50c28d1f4960711e31f4985087e3417"
 	Dest   = "libpcap"
 )
 

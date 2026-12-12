@@ -226,4 +226,5 @@ const (
 	DLT_EDK2_MM                    = 302
 	DLT_DEBUG_ONLY                 = 303
 	DLT_DECT_NR_TAP                = 304
+	DLT_ETW2                       = 305
 )
