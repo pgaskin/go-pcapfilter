@@ -112,6 +112,9 @@ $(OBJS): $(wildcard *.h)
 # everything depends on the generated grammar
 $(OBJS): scanner.h grammar.h
 
+# everything needs the libc headers to exist before compiling
+$(OBJS): | libc/.generated
+
 # generate wasm2go libc (and remove some conflicting headers)
 libc/.generated:
 	CGO_ENABLED=0 $(LIBC_GEN) -c-out libc
