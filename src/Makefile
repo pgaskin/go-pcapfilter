@@ -1,6 +1,6 @@
 MAKEFLAGS += -r
 
-WASM2GO_VERSION := 3acef445bce9927a8e9a9534533ca0a025c94784
+WASM2GO_VERSION := 3f786deabfbf0c1ac34ee5308df96532874bb239
 LIBPCAP_VERSION := $(shell cut -c1-10 libpcap/COMMIT)
 
 CC       := wasm32-wasip1-clang
